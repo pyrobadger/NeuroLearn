@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f9fafb;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  transition: background 0.3s ease;
+}
+button {
+  transition: all 0.2s ease-in-out;
+}
+button:active {
+  transform: scale(0.97);
+}
